@@ -1,0 +1,15 @@
+Thumbs.db
+Desktop.ini
+*.lnk
+*.tmp
+*.bak
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+build/
+*.log
+*.o
+*.bin
+*.elf
+*.map
