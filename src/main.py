@@ -34,7 +34,7 @@ drivetrain = SmartDrive(
 )
 
 # Manipulator motors (Flop Hero Bot: Arm + Bean-Bag Intake)
-arm_motor = Motor(Ports.PORT12, False)
+arm_motor = Motor(Ports.PORT10, False)
 intake_motor = Motor(Ports.PORT11 , False)
 
 # Optional front bumper sensor (set to your port if installed)
